@@ -420,3 +420,14 @@ text-transform: uppercase;
   font-family: 'Fraunces';
   color: hsl(36, 22%, 86%);
 }
+
+
+/*Three box*/
+
+.guest-info{
+  display: flex;
+  gap: 10px;
+}
+.guest-box{
+  padding: 5px;
+}
