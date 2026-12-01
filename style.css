@@ -221,7 +221,6 @@ position: relative;
 
 
 
-
 .hostCard{
    background-image: linear-gradient(45deg, hsl(15, 69%, 37%), hsl(22, 72%, 56%));
   transform: rotate(5deg);
@@ -230,6 +229,7 @@ position: relative;
   box-shadow: 0 0 10px hsla(0, 0%, 0%, 0.192);
   width:300px;
 }
+
 
 .hostCard-heading{
   display: flex;
@@ -247,8 +247,24 @@ position: relative;
 .note-hostCard{
   position: relative;
   top: 5px;
-  font-size: 15px;
+  font-size: 18px;
   text-transform: none;
-  font-family: 'DMMono';
+  font-family: 'Fraunces-Italic';
   color: hsl(44, 84%, 75%);
+}
+.Margaux{
+  position: relative;
+  top: -6px;
+  font-size: 27px;
+  text-transform: none;
+  font-family: 'Fraunces-Italic';
+  color: hwb(0 100% 0%);
+}
+.paragraph-hostCard{
+    position: relative;
+  top: -6px;
+  font-size: 14px;
+  text-transform: none;
+  font-family: 'DMSans';
+  color: hsl(36, 22%, 86%);
 }
