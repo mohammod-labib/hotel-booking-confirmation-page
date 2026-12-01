@@ -1,3 +1,8 @@
+:root{
+  --ash-1: hwb(0 27% 73%);
+  --black:#000000;
+}
+
 
 body{
   margin: 0;
@@ -222,40 +227,61 @@ position: relative;
   
 }
 .recive-line1{
-      position: relative;
-  top: 0px;
   font-size: 11px;
   text-transform: uppercase;
   font-family: 'Fraunces';
-  color: hwb(0 27% 73%);
+  color:var(--ash-1);
   display: flex;
   justify-content: space-between;
 }
 .recive-line2{
-      position: relative;
-  top: 0px;
-  font-size: 15px;
+  font-size: 18px;
   font-family: 'Fraunces';
   color: lab(0% 0 0);
   display: flex;
   justify-content: space-between;
 }
 .line2-ah{
-        position: relative;
-  top: 0px;
   font-size: 11px;
   font-family: 'Fraunces';
-  color: hwb(0 27% 73%);
+  color: var(--ash-1);
   display: flex;
   justify-content: space-between;
 }
-.recive-line2::after{
-  content: "";
-  display: block;
-  width: 100px;
-  background-color: black;
-  height: 1px;
-  margin-top: 5px;
+.st-line-1{
+  background-color: hsl(0, 0%, 69%);
+  height: 0.5px;
+  width: 100%;
+  margin: 10px 0px;
+  
+}
+
+
+.check-in-out{
+  display: flex;
+  margin: 5px ;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.check{
+  text-transform: uppercase;
+    font-size: 10px;
+  font-family: 'DMSans';
+  color: var(--ash-1);
+}
+.date{
+text-transform: uppercase;
+    font-size: 19px;
+  font-family: 'Fraunces';
+  color: var(--black);
+}
+.day{
+  text-transform: uppercase;
+    font-size: 10px;
+  font-family: 'DMSans';
+  color: var(--ash-1);
 }
 
 
