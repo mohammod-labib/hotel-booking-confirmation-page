@@ -32,7 +32,8 @@ body{
 
 
 .Sidebar{
-  display: inline-flex;
+  display: flex;
+  justify-content: space-between;
   flex-direction: column;
   position: relative;
   width: 210px;
