@@ -243,3 +243,12 @@ position: relative;
   font-family: 'DMMono';
   color: white;
 }
+
+.note-hostCard{
+  position: relative;
+  top: 5px;
+  font-size: 15px;
+  text-transform: none;
+  font-family: 'DMMono';
+  color: hsl(44, 84%, 75%);
+}
