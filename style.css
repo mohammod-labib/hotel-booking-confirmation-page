@@ -215,6 +215,8 @@ position: relative;
   border-radius: 15px;
   box-shadow: 0 0 10px hsla(0, 0%, 0%, 0.192);
   width:300px;
+
+  font-size: 10px;
 }
 
 
@@ -264,6 +266,22 @@ position: relative;
     position: relative;
   top: -6px;
   font-size: 14px;
+  text-transform: none;
+  font-family: 'DMSans';
+  color: hsl(36, 22%, 86%);
+}
+.room-hostCard{
+      position: relative;
+  top: 40px;
+  font-size: 12px;
+  text-transform: none;
+  font-family: 'DMSans';
+  color: hsl(36, 22%, 86%);
+}
+.garrigue{
+    position: relative;
+  top: 40px;
+  font-size: 20px;
   text-transform: none;
   font-family: 'DMSans';
   color: hsl(36, 22%, 86%);
