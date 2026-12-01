@@ -206,6 +206,9 @@ position: relative;
     gap: 0px;
     flex: 1;
   }
+    .main-card-grid:hover{
+      background-color: ;
+    }
 
 
 .recive-card{
@@ -216,7 +219,7 @@ position: relative;
   box-shadow: 0 0 10px hsla(0, 0%, 0%, 0.192);
   width:300px;
 
-  font-size: 10px;
+  
 }
 
 
