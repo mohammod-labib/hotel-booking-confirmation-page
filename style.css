@@ -224,9 +224,9 @@ position: relative;
 .recive-line1{
       position: relative;
   top: 0px;
-  font-size: 12px;
-  text-transform: none;
-  font-family: 'DMSans';
+  font-size: 11px;
+  text-transform: uppercase;
+  font-family: 'Fraunces';
   color: hwb(0 27% 73%);
   display: flex;
   justify-content: space-between;
@@ -234,12 +234,28 @@ position: relative;
 .recive-line2{
       position: relative;
   top: 0px;
-  font-size: 12px;
-  text-transform: none;
-  font-family: 'DMSans';
+  font-size: 15px;
+  font-family: 'Fraunces';
   color: lab(0% 0 0);
   display: flex;
   justify-content: space-between;
+}
+.line2-ah{
+        position: relative;
+  top: 0px;
+  font-size: 11px;
+  font-family: 'Fraunces';
+  color: hwb(0 27% 73%);
+  display: flex;
+  justify-content: space-between;
+}
+.recive-line2::after{
+  content: "";
+  display: block;
+  width: 100px;
+  background-color: black;
+  height: 1px;
+  margin-top: 5px;
 }
 
 
