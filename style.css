@@ -242,6 +242,8 @@ position: relative;
   justify-content: space-between;
 }
 .line2-ah{
+  position: relative;
+  top: -6px;
   font-size: 11px;
   font-family: 'Fraunces';
   color: var(--ash-1);
@@ -252,14 +254,14 @@ position: relative;
   background-color: hsl(0, 0%, 69%);
   height: 0.5px;
   width: 100%;
-  margin: 10px 0px;
+  margin: 1px 0px;
   
 }
 
 
 .check-in-out{
   display: flex;
-  margin: 5px ;
+  margin: 4px ;
   align-items: center;
   justify-content: center;
   gap: 30px;
@@ -269,18 +271,21 @@ position: relative;
   align-items: center;
 }
 .check{
+  margin: 3px 0px;
   text-transform: uppercase;
     font-size: 10px;
   font-family: 'DMSans';
   color: var(--ash-1);
 }
 .date{
+    margin: 3px 0px;
 text-transform: uppercase;
     font-size: 19px;
   font-family: 'Fraunces';
   color: var(--black);
 }
 .day{
+    margin: 3px 0px; 
   text-transform: uppercase;
     font-size: 10px;
   font-family: 'DMSans';
@@ -288,24 +293,33 @@ text-transform: uppercase;
 }
 
 .items{
-  display: flex;
-  flex-direction: column;
+  display:grid;
+  grid-template-columns: 1fr;
 
 }
 .items div{
+     height: 30px;
+  margin: 0px;
   display: flex;
   justify-content: space-between;
 }
-.items div p{
+.items div .text{
+
     font-size: 12px;
   font-family: 'DMSans';
   color: var(--black);
 }
 .tax-item{
-    font-size: 1px;
+    font-size: 11px;
   font-family: 'DMSans';
   color: var(--ash-1);
 }
+.tax-cost{
+    font-size: 11px;
+  font-family: 'DMSans';
+  color: var(--ash-1);
+}
+
 
 
 
