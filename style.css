@@ -33,14 +33,19 @@ body{
 
 .Sidebar{
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   flex-direction: column;
   position: relative;
   width: 210px;
   border-right: 1px solid hsl(33, 17%, 41%);
   
 }
-
+.up{
+  background-color: red;
+}
+.down{
+  background-color: green;
+}
 .maison{
   color: hsl(15, 69%, 37%);
 }
@@ -108,8 +113,7 @@ body{
 
 
 .temperature{
-  position: relative;
-  top: 120px;
+ 
   margin: 10px 15px;
   background-color:  hsl(44, 84%, 75%);
   border-radius: 15px;
@@ -157,8 +161,7 @@ body{
   font-family: 'DMMono';
   font-size: 11px;
   margin: 10px 17px;
-  position: relative;
-  top: 120px;
+
 }
 
 
